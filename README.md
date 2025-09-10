@@ -11,3 +11,4 @@ I'm only providing codes for this projec you need
 Motor drive and 2 battery 
 Battery Holder 
 also this is a budget friendly project, it cost me overall upto 1600 rs for all this materials.
+(p.s) there are 2 different codes provided for, both worked completely fine for me althought in the ino i had troubles with motor wiring and tires spinned out becuz i had plastic tires but if you have good budget overall you should give it a try.
